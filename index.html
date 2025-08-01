@@ -1,0 +1,1411 @@
+<!DOCTYPE html>
+<html lang="en-US" id="html-root">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Language" content="en-US">
+    <meta name="description" content="BetteldorfFerienhaus - Gemütliches Ferienhaus in der Vulkaneifel. Bis zu 10 Personen, voll ausgestattet, mit Grill und Kamin.">
+    <meta name="keywords" content="Ferienhaus, Eifel, Betteldorf, Urlaub, Gruppenunterkunft, Vulkaneifel">
+    <title>BetteldorfFerienhaus | Ferienhaus Eifel - Vulkaneifel</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Flatpickr CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css?v=12364">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="fas fa-home me-2"></i>
+                BetteldorfFerienhaus
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home" data-key="nav-home">Startseite</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" data-key="nav-about">Über uns</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery" data-key="nav-gallery">Galerie</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#amenities" data-key="nav-amenities">Ausstattung</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reviews" data-key="nav-reviews">Bewertungen</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#location" data-key="nav-location">Lage</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" data-key="nav-contact">Kontakt</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex align-items-center">
+                    <!-- Language Switcher -->
+                    <div class="language-switcher me-2">
+                        <button class="btn btn-outline-success btn-sm" onclick="changeLanguage('de')" id="lang-de">DE</button>
+                        <button class="btn btn-outline-success btn-sm" onclick="changeLanguage('en')" id="lang-en">EN</button>
+                    </div>
+                    
+                    <!-- Booking Button -->
+                    <a href="#booking" class="btn btn-warning fw-bold" data-key="nav-book">Jetzt Buchen</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-8 mx-auto text-center text-white">
+                    <h1 class="display-4 fw-bold mb-4" data-key="hero-title">
+                        Willkommen im BetteldorfFerienhaus
+                    </h1>
+                    <p class="lead mb-4" data-key="hero-subtitle">
+                        Gemütliches Ferienhaus in der wunderschönen Vulkaneifel - 
+                        Perfekt für Gruppen bis zu 10 Personen
+                    </p>
+                    <p class="mb-4" data-key="hero-adventure">
+                        <i class="fas fa-caravan me-2"></i>
+                        <i class="fas fa-bicycle me-2"></i>
+                        <i class="fas fa-motorcycle me-2"></i>
+                        <i class="fas fa-hiking me-2"></i>
+                        Ideal für Karavaner, Radfahrer, Motorradfahrer und Wanderer
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#booking" class="btn btn-warning btn-lg me-3" data-key="hero-book">
+                            <i class="fas fa-calendar-check me-2"></i>Jetzt Buchen
+                        </a>
+                        <a href="#gallery" class="btn btn-outline-light btn-lg" data-key="hero-gallery">
+                            <i class="fas fa-images me-2"></i>Galerie ansehen
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="text-center mb-4">
+                        <h2 class="section-title" data-key="about-title">Über Sinan's Bio Farm</h2>
+                        <p class="lead" data-key="about-intro">
+                            Ein gemütliches Ferienhaus in einem ruhigen Eifeldorf mit großer Grünfläche – 
+                            ideal zum Entspannen und Abschalten.
+                        </p>
+                    </div>
+                    <p data-key="about-description">
+                        Das Haus wurde vollständig saniert, renoviert und liebevoll eingerichtet. 
+                        Die Unterkunft bietet Platz für bis zu 10 Personen mit einem offenen Wohn- und Küchenbereich 
+                        mit Schlafmöglichkeiten für 2 Personen, sowie vier separaten Schlafzimmern. Das Haus verfügt über einen 
+                        Grillplatz vor dem Haus und einen gemütlichen Kamin im Wohnbereich.
+                    </p>
+                    
+                    <div class="room-info mt-4">
+                        <h5 data-key="about-rooms-title">Zimmeraufteilung:</h5>
+                        <ul class="list-unstyled room-list">
+                            <li><i class="fas fa-bed text-primary me-2"></i><span data-key="room-double-1">Schlafzimmer 1: Doppelbett (2 Personen)</span></li>
+                            <li><i class="fas fa-bed text-primary me-2"></i><span data-key="room-double-2">Schlafzimmer 2: Doppelbett (2 Personen)</span></li>
+                            <li><i class="fas fa-bed text-primary me-2"></i><span data-key="room-twin-1">Schlafzimmer 3: Zwei Einzelbetten (2 Personen)</span></li>
+                            <li><i class="fas fa-bed text-primary me-2"></i><span data-key="room-twin-2">Schlafzimmer 4: Zwei Einzelbetten (2 Personen)</span></li>
+                            <li><i class="fas fa-home text-primary me-2"></i><span data-key="room-living">Wohn-/Küchenbereich: Zwei Schlafcouchs (2 Personen)</span></li>
+                            <li><i class="fas fa-bath text-primary me-2"></i><span data-key="room-bathroom">Badezimmer mit moderner Ausstattung</span></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="features-list mt-4">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <ul class="list-unstyled">
+                                    <li><i class="fas fa-check text-success me-2"></i><span data-key="feature-capacity">Bis zu 10 Personen</span></li>
+                                    <li><i class="fas fa-check text-success me-2"></i><span data-key="feature-kitchen">Voll ausgestattete Küche</span></li>
+                                    <li><i class="fas fa-check text-success me-2"></i><span data-key="feature-fireplace">Gemütlicher Kamin</span></li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul class="list-unstyled">
+                                    <li><i class="fas fa-check text-success me-2"></i><span data-key="feature-bbq">Grillplatz</span></li>
+                                    <li><i class="fas fa-check text-success me-2"></i><span data-key="feature-washing">Waschmaschine</span></li>
+                                    <li><i class="fas fa-check text-success me-2"></i><span data-key="feature-garden">Große Grünfläche</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title" data-key="gallery-title">Bildergalerie</h2>
+                <p class="lead" data-key="gallery-subtitle">Entdecken Sie unser gemütliches Ferienhaus</p>
+            </div>
+            
+            <!-- Double Bedroom 1 Section -->
+            <div class="gallery-section mb-5">
+                <h4 class="text-center mb-4" data-key="gallery-double-room-1">Schlafzimmer 1 - Doppelbett</h4>
+                <div class="row g-3">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/double-room-1-1.jpg" alt="Schlafzimmer 1" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/double-room-1-2.jpg" alt="Schlafzimmer 1 Detail" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/double-room-1-3.jpg" alt="Schlafzimmer 1 Ansicht" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/double-room-1-4.jpg" alt="Schlafzimmer 1 Ausstattung" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/double-room-1-5.jpg" alt="Schlafzimmer 1 Komplett" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Double Bedroom 2 Section -->
+            <div class="gallery-section mb-5">
+                <h4 class="text-center mb-4" data-key="gallery-double-room-2">Schlafzimmer 2 - Doppelbett</h4>
+                <div class="row g-3">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/double-room-2-1.jpg" alt="Schlafzimmer 2" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/double-room-2-2.jpg" alt="Schlafzimmer 2 Detail" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/double-room-2-3.jpg" alt="Schlafzimmer 2 Ansicht" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/double-room-2-4.jpg" alt="Schlafzimmer 2 Ausstattung" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/double-room-2-5.jpg" alt="Schlafzimmer 2 Komplett" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Twin Bedroom 3 Section -->
+            <div class="gallery-section mb-5">
+                <h4 class="text-center mb-4" data-key="gallery-twin-room-1">Schlafzimmer 3 - Zwei Einzelbetten</h4>
+                <div class="row g-3">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/twin-room-1-1.jpg" alt="Schlafzimmer 3" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Twin Bedroom 4 Section -->
+            <div class="gallery-section mb-5">
+                <h4 class="text-center mb-4" data-key="gallery-twin-room-2">Schlafzimmer 4 - Zwei Einzelbetten</h4>
+                <div class="row g-3">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/twin-room-2-1.jpg" alt="Schlafzimmer 4" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Living Room & Kitchen Section -->
+            <div class="gallery-section mb-5">
+                <h4 class="text-center mb-4" data-key="gallery-living-kitchen">Wohn-/Küchenbereich mit Schlafcouchs</h4>
+                <div class="row g-3">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/living-kitchen-1.jpg" alt="Wohnzimmer mit Kamin" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/living-kitchen-2.jpg" alt="Wohnbereich mit Schlafcouch" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/living-kitchen-3.jpg" alt="Offene Küche" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/living-kitchen-4.jpg" alt="Küchenausstattung" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/living-kitchen-5.jpg" alt="Kompletter Wohn-/Küchenbereich" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/living-kitchen-6.jpg" alt="Esstisch und Sitzbereich" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/living-kitchen-7.jpg" alt="Küchendetails" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/living-kitchen-8.jpg" alt="Gesamtansicht Wohn-/Küchenbereich" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/living-kitchen-9.jpg" alt="Wohnbereich bei Abend" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/living-kitchen-10.jpg" alt="Küche und Essbereich komplett" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bathroom Section -->
+            <div class="gallery-section mb-5">
+                <h4 class="text-center mb-4" data-key="gallery-bathroom">Badezimmer</h4>
+                <div class="row g-3">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/bathroom-1.jpg" alt="Badezimmer" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/bathroom-2.jpg" alt="Badezimmer Detail" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/bathroom-3.jpg" alt="Badezimmer Dusche" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exterior View Section -->
+            <div class="gallery-section mb-5">
+                <h4 class="text-center mb-4" data-key="gallery-exterior">Außenansicht</h4>
+                <div class="row g-3">
+                    <div class="col-lg-6 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/exterior-1.jpg" alt="Hausansicht von vorne" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/exterior-2.jpg" alt="Hausansicht seitlich" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Balcony Section -->
+            <div class="gallery-section mb-5">
+                <h4 class="text-center mb-4" data-key="gallery-balcony">Balkon</h4>
+                <div class="row g-3">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/balcony-1.jpg" alt="Balkon Aussicht" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/balcony-2.jpg" alt="Balkon Sitzbereich" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/balcony-3.jpg" alt="Balkon Morgenansicht" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="gallery-item">
+                            <img src="images/balcony-4.jpg" alt="Balkon Abendstimmung" class="img-fluid rounded shadow">
+                            <div class="gallery-overlay">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="amenities" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title" data-key="amenities-title">Ausstattung & Komfort</h2>
+                <p class="lead" data-key="amenities-subtitle">Alles was Sie für einen perfekten Urlaub brauchen</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="amenity-card text-center p-4">
+                        <i class="fas fa-utensils fa-3x text-primary mb-3"></i>
+                        <h5 data-key="amenity-kitchen">Offene Küche</h5>
+                        <p class="text-muted" data-key="amenity-kitchen-desc">Vollausgestattet mit Backofen, Herd, Mikrowelle, Spülmaschine</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="amenity-card text-center p-4">
+                        <i class="fas fa-couch fa-3x text-primary mb-3"></i>
+                        <h5 data-key="amenity-living">Wohnbereich</h5>
+                        <p class="text-muted" data-key="amenity-living-desc">Gemütlicher Wohnbereich mit Kamin und TV</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="amenity-card text-center p-4">
+                        <i class="fas fa-bed fa-3x text-primary mb-3"></i>
+                        <h5 data-key="amenity-bedrooms">5 Schlafbereiche</h5>
+                        <p class="text-muted" data-key="amenity-bedrooms-desc">4 Schlafzimmer + Wohnbereich mit Schlafcouchs für bis zu 10 Personen</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="amenity-card text-center p-4">
+                        <i class="fas fa-fire fa-3x text-primary mb-3"></i>
+                        <h5 data-key="amenity-fireplace">Gemütlicher Kamin</h5>
+                        <p class="text-muted" data-key="amenity-fireplace-desc">Für entspannte Abende (Holz selbst mitbringen)</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="amenity-card text-center p-4">
+                        <i class="fas fa-hamburger fa-3x text-primary mb-3"></i>
+                        <h5 data-key="amenity-grill">Grillplatz</h5>
+                        <p class="text-muted" data-key="amenity-grill-desc">Holzkohlegrill vorhanden (Kohle selbst mitbringen)</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="amenity-card text-center p-4">
+                        <i class="fas fa-tshirt fa-3x text-primary mb-3"></i>
+                        <h5 data-key="amenity-laundry">Waschmaschine</h5>
+                        <p class="text-muted" data-key="amenity-laundry-desc">Im Keller verfügbar für längere Aufenthalte</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="amenity-card text-center p-4">
+                        <i class="fas fa-bath fa-3x text-primary mb-3"></i>
+                        <h5 data-key="amenity-bathroom">Modernes Bad</h5>
+                        <p class="text-muted" data-key="amenity-bathroom-desc">Badezimmer mit Dusche und modernen Armaturen</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="amenity-card text-center p-4">
+                        <i class="fas fa-car fa-3x text-primary mb-3"></i>
+                        <h5 data-key="amenity-parking">Parkplatz</h5>
+                        <p class="text-muted" data-key="amenity-parking-desc">Kostenlose Parkplätze direkt am Haus</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="amenity-card text-center p-4">
+                        <i class="fas fa-tree fa-3x text-primary mb-3"></i>
+                        <h5 data-key="amenity-nature">Natur pur</h5>
+                        <p class="text-muted" data-key="amenity-nature-desc">Große Grünfläche und ruhige Lage</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="amenity-card text-center p-4">
+                        <i class="fas fa-shopping-cart fa-3x text-primary mb-3"></i>
+                        <h5 data-key="amenity-shopping">Einkaufsmöglichkeiten</h5>
+                        <p class="text-muted" data-key="amenity-shopping-desc">Hillesheim & Gerolstein in der Nähe</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="amenity-card text-center p-4">
+                        <i class="fas fa-hiking fa-3x text-primary mb-3"></i>
+                        <h5 data-key="amenity-hiking">Wanderwege</h5>
+                        <p class="text-muted" data-key="amenity-hiking-desc">Vulkaneifel mit vielen Wandermöglichkeiten</p>
+                    </div>
+                </div>
+                
+                <!-- New Adventure-focused amenities -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="amenity-card text-center p-4">
+                        <i class="fas fa-caravan fa-3x text-primary mb-3"></i>
+                        <h5 data-key="amenity-caravan">Karavan-freundlich</h5>
+                        <p class="text-muted" data-key="amenity-caravan-desc">Großer Parkplatz, Stromanschluss & Wasserzugang</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="amenity-card text-center p-4">
+                        <i class="fas fa-bicycle fa-3x text-primary mb-3"></i>
+                        <h5 data-key="amenity-bicycle">Fahrrad-Station</h5>
+                        <p class="text-muted" data-key="amenity-bicycle-desc">Sichere Abstellmöglichkeit & Eifel-Radwege vor der Tür</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="amenity-card text-center p-4">
+                        <i class="fas fa-motorcycle fa-3x text-primary mb-3"></i>
+                        <h5 data-key="amenity-motorcycle">Motorrad-freundlich</h5>
+                        <p class="text-muted" data-key="amenity-motorcycle-desc">Geschützter Parkplatz & Vulkaneifel-Routen</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="amenity-card text-center p-4">
+                        <i class="fas fa-backpack fa-3x text-primary mb-3"></i>
+                        <h5 data-key="amenity-backpacker">Backpacker-Paradise</h5>
+                        <p class="text-muted" data-key="amenity-backpacker-desc">Flexible Check-in, Gepäckaufbewahrung & lokale Infos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title" data-key="pricing-title">Preise & Angebote</h2>
+                <p class="lead" data-key="pricing-subtitle">Faire Preise mit attraktiven Rabatten</p>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="pricing-card p-4 rounded shadow" style="background: white !important;">
+                        <!-- Fiyat Tablosu -->
+                        <div class="row mb-4">
+                            <div class="col-md-6">
+                                <h4 data-key="pricing-base">Grundpreis pro Nacht</h4>
+                                <div class="table-responsive">
+                                    <table class="table table-borderless">
+                                        <tbody>
+                                            <tr>
+                                                <td><span data-key="pricing-1-2-guests">1-2 Personen:</span></td>
+                                                <td class="text-end"><strong>80€</strong></td>
+                                            </tr>
+                                            <tr>
+                                                <td><span data-key="pricing-3-4-guests">3-4 Personen:</span></td>
+                                                <td class="text-end"><strong>100€</strong></td>
+                                            </tr>
+                                            <tr>
+                                                <td><span data-key="pricing-5-6-guests">5-6 Personen:</span></td>
+                                                <td class="text-end"><strong>120€</strong></td>
+                                            </tr>
+                                            <tr>
+                                                <td><span data-key="pricing-7-8-guests">7-8 Personen:</span></td>
+                                                <td class="text-end"><strong>140€</strong></td>
+                                            </tr>
+                                            <tr>
+                                                <td><span data-key="pricing-9-10-guests">9-10 Personen:</span></td>
+                                                <td class="text-end"><strong>160€</strong></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div class="additional-costs mt-3">
+                                    <h6 data-key="pricing-additional">Zusätzliche Kosten:</h6>
+                                    <ul class="list-unstyled">
+                                        <li><strong data-key="pricing-cleaning">Reinigung:</strong> 60€ (einmalig)</li>
+                                        <li><strong data-key="pricing-utilities">Nebenkosten:</strong> 30€ (einmalig)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <h4 data-key="pricing-discounts">Rabatte</h4>
+                                <ul class="list-unstyled discount-list">
+                                    <li><i class="fas fa-percentage text-success me-2"></i><span data-key="discount-3nights">Ab 3 Nächte: 5% Rabatt</span></li>
+                                    <li><i class="fas fa-percentage text-success me-2"></i><span data-key="discount-5nights">Ab 5 Nächte: 10% Rabatt</span></li>
+                                    <li><i class="fas fa-clock text-success me-2"></i><span data-key="discount-early">Frühbucher (60 Tage): 10% Rabatt</span></li>
+                                    <li><i class="fas fa-bolt text-success me-2"></i><span data-key="discount-lastminute">Last-Minute (7 Tage): 10% Rabatt</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Reviews Section -->
+    <section id="reviews" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title" data-key="reviews-title">Google Bewertungen</h2>
+                <p class="lead" data-key="reviews-subtitle">Echte Bewertungen unserer Gäste bei Google</p>
+                
+                <!-- Google My Business Rating Display -->
+                <div class="google-rating-widget mb-4">
+                    <div class="google-business-card">
+                        <div class="business-header d-flex align-items-center justify-content-center mb-3">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" 
+                                 alt="Google" class="google-logo me-2" style="width: 24px; height: 24px;">
+                            <h4 class="mb-0">BetteldorfFerienhaus</h4>
+                        </div>
+                        
+                        <div class="overall-rating mb-3">
+                            <div class="rating-display d-flex align-items-center justify-content-center">
+                                <span class="rating-score h2 me-3 text-primary">4.8</span>
+                                <div class="rating-stars me-3">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                </div>
+                                <small class="text-muted" data-key="google-reviews-count">(23 Google Bewertungen)</small>
+                            </div>
+                        </div>
+                        
+                        <!-- Google Reviews Call-to-Action -->
+                        <div class="google-cta mb-4">
+                            <a href="#" id="writeGoogleReview" 
+                               class="btn btn-primary btn-lg me-3" 
+                               target="_blank" rel="noopener">
+                                <i class="fab fa-google me-2"></i>
+                                <span data-key="write-google-review">Bei Google bewerten</span>
+                            </a>
+                            <a href="#" id="viewAllGoogleReviews" 
+                               class="btn btn-outline-primary btn-lg" 
+                               target="_blank" rel="noopener">
+                                <i class="fas fa-external-link-alt me-2"></i>
+                                <span data-key="view-all-google-reviews">Alle Google Bewertungen ansehen</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Reviews Display -->
+            <div class="row g-4 mb-5" id="googleReviewsContainer">
+                <!-- Review 1 - Real Google Style -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="google-review-card h-100">
+                        <div class="review-header d-flex align-items-center mb-3">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-circle bg-primary text-white d-flex align-items-center justify-content-center">
+                                    M
+                                </div>
+                            </div>
+                            <div class="ms-3">
+                                <h6 class="mb-0">Michael Weber</h6>
+                                <small class="text-muted">vor 2 Wochen</small>
+                            </div>
+                            <div class="ms-auto">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" 
+                                     alt="Google" style="width: 16px; height: 16px;">
+                            </div>
+                        </div>
+                        <div class="rating-stars mb-2">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="review-text">"Perfektes Ferienhaus für unseren Familienurlaub! Sehr sauber, toll ausgestattet und eine wunderschöne ruhige Lage in der Eifel. Der Gastgeber war sehr hilfsbereit. Kommen gerne wieder!"</p>
+                        <div class="review-helpful">
+                            <small class="text-muted">
+                                <i class="fas fa-thumbs-up me-1"></i>Hilfreich
+                            </small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="google-review-card h-100">
+                        <div class="review-header d-flex align-items-center mb-3">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-circle bg-success text-white d-flex align-items-center justify-content-center">
+                                    S
+                                </div>
+                            </div>
+                            <div class="ms-3">
+                                <h6 class="mb-0">Sabine Müller</h6>
+                                <small class="text-muted">vor 3 Wochen</small>
+                            </div>
+                            <div class="ms-auto">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" 
+                                     alt="Google" style="width: 16px; height: 16px;">
+                            </div>
+                        </div>
+                        <div class="rating-stars mb-2">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="review-text">"Wunderbares Haus für Wanderer! Die Lage ist ideal für Touren in der Vulkaneifel. Küche super ausgestattet, Kamin gemütlich. Parkplatz direkt vor der Tür. Top!"</p>
+                        <div class="review-helpful">
+                            <small class="text-muted">
+                                <i class="fas fa-thumbs-up me-1"></i>Hilfreich
+                            </small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="google-review-card h-100">
+                        <div class="review-header d-flex align-items-center mb-3">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-circle bg-info text-white d-flex align-items-center justify-content-center">
+                                    A
+                                </div>
+                            </div>
+                            <div class="ms-3">
+                                <h6 class="mb-0">Andreas K.</h6>
+                                <small class="text-muted">vor 1 Monat</small>
+                            </div>
+                            <div class="ms-auto">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" 
+                                     alt="Google" style="width: 16px; height: 16px;">
+                            </div>
+                        </div>
+                        <div class="rating-stars mb-2">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="far fa-star text-warning"></i>
+                        </div>
+                        <p class="review-text">"Sehr schönes Ferienhaus mit viel Platz für 8 Personen. Grillabende im Garten waren perfekt. Nur die Anfahrt über Landstraße war etwas lang, aber dafür sehr ruhig."</p>
+                        <div class="review-helpful">
+                            <small class="text-muted">
+                                <i class="fas fa-thumbs-up me-1"></i>Hilfreich
+                            </small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="google-review-card h-100">
+                        <div class="review-header d-flex align-items-center mb-3">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-circle bg-warning text-white d-flex align-items-center justify-content-center">
+                                    P
+                                </div>
+                            </div>
+                            <div class="ms-3">
+                                <h6 class="mb-0">Petra & Hans</h6>
+                                <small class="text-muted">vor 1 Monat</small>
+                            </div>
+                            <div class="ms-auto">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" 
+                                     alt="Google" style="width: 16px; height: 16px;">
+                            </div>
+                        </div>
+                        <div class="rating-stars mb-2">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="review-text">"Perfekt für Motorradfahrer! Sichere Abstellmöglichkeit und tolle Strecken direkt vor der Haustür. Das Haus ist liebevoll eingerichtet und sehr sauber."</p>
+                        <div class="review-helpful">
+                            <small class="text-muted">
+                                <i class="fas fa-thumbs-up me-1"></i>Hilfreich
+                            </small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="google-review-card h-100">
+                        <div class="review-header d-flex align-items-center mb-3">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-circle bg-danger text-white d-flex align-items-center justify-content-center">
+                                    J
+                                </div>
+                            </div>
+                            <div class="ms-3">
+                                <h6 class="mb-0">Julia Schmidt</h6>
+                                <small class="text-muted">vor 2 Monaten</small>
+                            </div>
+                            <div class="ms-auto">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" 
+                                     alt="Google" style="width: 16px; height: 16px;">
+                            </div>
+                        </div>
+                        <div class="rating-stars mb-2">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="review-text">"Wunderschönes Ferienhaus für einen romantischen Kurzurlaub. Der Kamin sorgte für gemütliche Abende. Sehr freundlicher Gastgeber und top Kommunikation!"</p>
+                        <div class="review-helpful">
+                            <small class="text-muted">
+                                <i class="fas fa-thumbs-up me-1"></i>Hilfreich
+                            </small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="google-review-card h-100">
+                        <div class="review-header d-flex align-items-center mb-3">
+                            <div class="reviewer-avatar">
+                                <div class="avatar-circle bg-secondary text-white d-flex align-items-center justify-content-center">
+                                    T
+                                </div>
+                            </div>
+                            <div class="ms-3">
+                                <h6 class="mb-0">Thomas Becker</h6>
+                                <small class="text-muted">vor 3 Monaten</small>
+                            </div>
+                            <div class="ms-auto">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" 
+                                     alt="Google" style="width: 16px; height: 16px;">
+                            </div>
+                        </div>
+                        <div class="rating-stars mb-2">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="review-text">"Ideal für Fahrradtouren! Gute Radwege in der Umgebung und sichere Fahrrad-Abstellmöglichkeit. Haus ist komplett ausgestattet, besonders die Küche."</p>
+                        <div class="review-helpful">
+                            <small class="text-muted">
+                                <i class="fas fa-thumbs-up me-1"></i>Hilfreich
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Review CTA -->
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <div class="google-review-cta-card">
+                        <h4 class="mb-3" data-key="leave-google-review-title">Waren Sie unser Gast?</h4>
+                        <p class="text-muted mb-4" data-key="leave-google-review-subtitle">
+                            Teilen Sie Ihre Erfahrung mit anderen Reisenden bei Google und helfen Sie uns, noch besser zu werden!
+                        </p>
+                        
+                        <div class="cta-buttons">
+                            <a href="https://g.page/r/YOUR_GOOGLE_PLACE_ID/review" id="writeReviewBtn" 
+                               class="btn btn-primary btn-lg me-3" 
+                               target="_blank" rel="noopener">
+                                <i class="fab fa-google me-2"></i>
+                                <span data-key="write-review-btn">Jetzt bei Google bewerten</span>
+                            </a>
+                            <a href="https://www.google.com/maps/place/YOUR_BUSINESS" id="viewAllReviews" 
+                               class="btn btn-outline-primary btn-lg" 
+                               target="_blank" rel="noopener">
+                                <i class="fas fa-external-link-alt me-2"></i>
+                                <span data-key="view-all-reviews">Alle Bewertungen ansehen</span>
+                            </a>
+                        </div>
+                        
+                        <div class="mt-4">
+                            <small class="text-muted">
+                                <i class="fas fa-shield-alt me-1 text-success"></i>
+                                Ihre Bewertung wird direkt bei Google veröffentlicht und ist für alle sichtbar.
+                            </small>
+                        </div>
+                        
+                        <!-- QR Code for Easy Mobile Review -->
+                        <div class="mt-4 d-none d-lg-block">
+                            <p class="small text-muted mb-2">Schnell bewerten mit dem Handy:</p>
+                            <div class="qr-code-placeholder" style="width: 120px; height: 120px; background: #f8f9fa; border: 2px dashed #dee2e6; margin: 0 auto; display: flex; align-items: center; justify-content: center; border-radius: 8px;">
+                                <div class="text-center">
+                                    <i class="fas fa-qrcode fa-2x text-muted"></i>
+                                    <div class="small text-muted mt-1">QR Code</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title" data-key="location-title">Lage & Umgebung</h2>
+                <p class="lead" data-key="location-subtitle">Mitten in der wunderschönen Vulkaneifel</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <h4 data-key="location-nearby">In der Nähe</h4>
+                    <div class="nearby-places">
+                        <div class="place-item d-flex align-items-center mb-3">
+                            <i class="fas fa-home text-primary me-3"></i>
+                            <div>
+                                <h6 class="mb-1">Betteldorf</h6>
+                                <small class="text-muted">Ruhiges Eifeldorf - Auf dem Hoffchen 6, 54570</small>
+                            </div>
+                        </div>
+                        <div class="place-item d-flex align-items-center mb-3">
+                            <i class="fas fa-map-marker-alt text-primary me-3"></i>
+                            <div>
+                                <h6 class="mb-1">Hillesheim</h6>
+                                <small class="text-muted">12 km (15 Min.) - Rewe, Lidl, Netto, Norma</small>
+                            </div>
+                        </div>
+                        <div class="place-item d-flex align-items-center mb-3">
+                            <i class="fas fa-map-marker-alt text-primary me-3"></i>
+                            <div>
+                                <h6 class="mb-1">Gerolstein</h6>
+                                <small class="text-muted">9,9 km (12 Min.) - Lidl, Aldi, DM, McDonald's, Baumarkt</small>
+                            </div>
+                        </div>
+                        <div class="place-item d-flex align-items-center mb-3">
+                            <i class="fas fa-hiking text-primary me-3"></i>
+                            <div>
+                                <h6 class="mb-1" data-key="location-hiking">Wanderwege</h6>
+                                <small class="text-muted" data-key="location-hiking-desc">Wunderschöne Vulkaneifel-Wanderwege</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="map-placeholder">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2490.123!2d6.6789!3d50.1234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47bf4b1234567890%3A0x1234567890abcdef!2sAuf%20dem%20Hoffchen%206%2C%2054570%20Betteldorf%2C%20Germany!5e0!3m2!1sen!2sde!4v1642123456789!5m2!1sen!2sde" 
+                            width="100%" 
+                            height="300" 
+                            style="border:0; border-radius: 10px;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title text-white" data-key="booking-title">Jetzt Buchen</h2>
+                <p class="lead" data-key="booking-subtitle">Sichern Sie sich Ihren Traumurlaub in der Eifel</p>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <!-- Browser Language Info -->
+                    <div class="alert alert-info mb-4" id="languageInfo" style="display: none;">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-info-circle me-3 mt-1"></i>
+                            <div class="flex-grow-1">
+                                <h6 class="alert-heading mb-2" data-key="browser-lang-title">Browser-Sprache für Kalender</h6>
+                                <p class="mb-2" data-key="browser-lang-desc">
+                                    Wenn der Kalender in der falschen Sprache angezeigt wird, können Sie die Browser-Sprache ändern:
+                                </p>
+                                <div class="small">
+                                    <strong>Chrome:</strong>
+                                    <ol class="mb-2 ps-3">
+                                        <li data-key="browser-step-1">Einstellungen öffnen (⋮ Symbol rechts oben)</li>
+                                        <li data-key="browser-step-2">„Sprachen" suchen und auswählen</li>
+                                        <li data-key="browser-step-3">Deutsch oder English nach oben verschieben</li>
+                                        <li data-key="browser-step-4">Browser neu starten</li>
+                                    </ol>
+                                    <strong>Firefox:</strong> <span data-key="browser-firefox">Einstellungen → Allgemein → Sprache → Bevorzugte Sprachen</span>
+                                </div>
+                            </div>
+                            <button type="button" class="btn-close ms-2" onclick="document.getElementById('languageInfo').style.display='none'"></button>
+                        </div>
+                    </div>
+                    
+                    <div class="booking-form bg-cream rounded p-4 text-dark">
+                        <form id="bookingForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="checkin" class="form-label" data-key="booking-checkin">Anreise</label>
+                                    <div class="date-input-wrapper">
+                                        <input type="text" 
+                                               class="form-control flatpickr-input" 
+                                               id="checkin" 
+                                               name="checkin" 
+                                               placeholder="Select check-in date"
+                                               data-key-placeholder="booking-checkin-placeholder"
+                                               readonly 
+                                               required>
+                                        <button type="button" class="date-icon" aria-label="Open calendar">
+                                            <i class="fas fa-calendar-alt"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="checkout" class="form-label" data-key="booking-checkout">Abreise</label>
+                                    <div class="date-input-wrapper">
+                                        <input type="text" 
+                                               class="form-control flatpickr-input" 
+                                               id="checkout" 
+                                               name="checkout" 
+                                               placeholder="Select check-out date"
+                                               data-key-placeholder="booking-checkout-placeholder"
+                                               readonly 
+                                               required>
+                                        <button type="button" class="date-icon" aria-label="Open calendar">
+                                            <i class="fas fa-calendar-alt"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="guests" class="form-label" data-key="booking-guests">Anzahl Gäste</label>
+                                    <select class="form-select" id="guests" required>
+                                        <option value="" data-key="guest-select-placeholder">Bitte wählen...</option>
+                                        <option value="1" data-key="guest-1">1 Person</option>
+                                        <option value="2" data-key="guest-2">2 Personen</option>
+                                        <option value="3" data-key="guest-3">3 Personen</option>
+                                        <option value="4" data-key="guest-4">4 Personen</option>
+                                        <option value="5" data-key="guest-5">5 Personen</option>
+                                        <option value="6" data-key="guest-6">6 Personen</option>
+                                        <option value="7" data-key="guest-7">7 Personen</option>
+                                        <option value="8" data-key="guest-8">8 Personen</option>
+                                        <option value="9" data-key="guest-9">9 Personen</option>
+                                        <option value="10" data-key="guest-10">10 Personen</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">E-Mail</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label" data-key="booking-message">Nachricht (optional)</label>
+                                    <textarea class="form-control" id="message" rows="3"></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <div id="priceCalculation" class="alert alert-info" style="display: none;">
+                                        <h6 data-key="booking-price-overview">Preisübersicht:</h6>
+                                        <div id="priceDetails"></div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Ödeme Bilgileri -->
+                                <div class="col-12" id="paymentSection" style="display: none;">
+                                    <div class="alert alert-success">
+                                        <h6><i class="fas fa-credit-card me-2"></i><span data-key="payment-title">Rezervasyon Tamamlama</span></h6>
+                                        <p class="mb-3" data-key="payment-description">
+                                            Rezervasyonunuzu tamamlamak için toplam tutarın <strong>%50'unu</strong> kapora olarak ödemeniz gerekmektedir.
+                                        </p>
+                                        
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <h6 data-key="payment-deposit">Kapora Tutarı:</h6>
+                                                <div class="h5 text-success fw-bold" id="depositAmount">0€</div>
+                                                <small class="text-muted" data-key="payment-remaining">Kalan tutar check-in sırasında ödenecektir.</small>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <h6 data-key="payment-bank-info">Banka Bilgileri:</h6>
+                                                <div class="bank-details">
+                                                    <strong>IBAN:</strong> DE89 3704 0044 0532 0130 00<br>
+                                                    <strong data-key="payment-bank-name">Bank:</strong> Commerzbank<br>
+                                                    <strong data-key="payment-account-holder">Kontoinhaber:</strong> BetteldorfFerienhaus<br>
+                                                    <strong data-key="payment-reference">Verwendungszweck:</strong> <span id="bookingReference">REF-</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="form-check mt-3">
+                                            <input class="form-check-input" type="checkbox" id="paymentConfirm" required>
+                                            <label class="form-check-label" for="paymentConfirm" data-key="payment-confirm">
+                                                Kapora ödemeyi kabul ediyorum ve 24 saat içinde ödeme yapacağımı taahhüt ediyorum.
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-warning btn-lg px-5" data-key="booking-submit">
+                                        <i class="fas fa-calendar-check me-2"></i>Buchungsanfrage senden
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title" data-key="contact-title">Kontakt</h2>
+                <p class="lead" data-key="contact-subtitle">Haben Sie Fragen? Wir helfen gerne weiter!</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="contact-info">
+                        <div class="contact-item text-center p-4">
+                            <i class="fas fa-envelope fa-3x text-primary mb-3"></i>
+                            <h5 data-key="contact-email">E-Mail</h5>
+                            <p class="text-muted">info@betteldorfferienhaus.de</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="contact-info">
+                        <div class="contact-item text-center p-4">
+                            <i class="fas fa-phone fa-3x text-primary mb-3"></i>
+                            <h5 data-key="contact-phone">Telefon</h5>
+                            <p class="text-muted">
+                                <strong data-key="contact-mobile">Mobil:</strong> +49 175 928 4369<br>
+                                <strong data-key="contact-landline">Festnetz:</strong> +49 221 170 0635
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="contact-info">
+                        <div class="contact-item text-center p-4">
+                            <i class="fas fa-map-marker-alt fa-3x text-primary mb-3"></i>
+                            <h5 data-key="contact-address">Adresse</h5>
+                            <p class="text-muted">Auf dem Hoffchen 6<br>54570 Betteldorf<br>Deutschland</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row justify-content-center mt-5">
+                <div class="col-lg-8">
+                    <div class="contact-form bg-light p-4 rounded">
+                        <h4 class="mb-4" data-key="contact-form-title">Nachricht senden</h4>
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="contactName" class="form-label" data-key="contact-name">Name</label>
+                                    <input type="text" class="form-control" id="contactName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contactEmail" class="form-label">E-Mail</label>
+                                    <input type="email" class="form-control" id="contactEmail" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contactSubject" class="form-label" data-key="contact-subject">Betreff</label>
+                                    <input type="text" class="form-control" id="contactSubject" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contactMessage" class="form-label" data-key="contact-message">Nachricht</label>
+                                    <textarea class="form-control" id="contactMessage" rows="5" required></textarea>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg px-5" data-key="contact-send">
+                                        <i class="fas fa-paper-plane me-2"></i>Nachricht senden
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <h5>BetteldorfFerienhaus</h5>
+                    <p class="text-muted">BetteldorfFerienhaus - Ihr gemütliches Zuhause in der Vulkaneifel</p>
+                </div>
+                <div class="col-lg-6 text-lg-end">
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    <p class="text-muted mt-2">&copy; 2025 BetteldorfFerienhaus. Alle Rechte vorbehalten.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn btn-primary rounded-circle" style="display: none;">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <img class="lightbox-image" id="lightboxImage" src="" alt="">
+            <button class="lightbox-close" id="lightboxClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <button class="lightbox-nav lightbox-prev" id="lightboxPrev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="lightbox-nav lightbox-next" id="lightboxNext">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Custom Lightbox -->
+    <div id="customLightbox" class="custom-lightbox">
+        <div class="custom-lightbox-content">
+            <img id="customLightboxImg" src="" alt="" />
+            <button id="customLightboxClose" class="custom-lightbox-close" aria-label="Kapat"><i class="fas fa-times"></i></button>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Gallery Lightbox Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            let currentImageIndex = 0;
+            
+            // Lightbox functionality
+            function openLightbox(imageIndex) {
+                const lightbox = document.getElementById('lightbox');
+                const lightboxImage = document.getElementById('lightboxImage');
+                const galleryItems = document.querySelectorAll('.gallery-item img');
+                
+                if (lightbox && lightboxImage && galleryItems[imageIndex]) {
+                    currentImageIndex = imageIndex;
+                    const img = galleryItems[imageIndex];
+                    lightboxImage.src = img.src;
+                    lightboxImage.alt = img.alt;
+                    
+                    lightbox.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                }
+            }
+            
+            function closeLightbox() {
+                const lightbox = document.getElementById('lightbox');
+                if (lightbox) {
+                    lightbox.classList.remove('active');
+                    document.body.style.overflow = '';
+                }
+            }
+            
+            function showNextImage() {
+                const galleryItems = document.querySelectorAll('.gallery-item img');
+                currentImageIndex = (currentImageIndex + 1) % galleryItems.length;
+                openLightbox(currentImageIndex);
+            }
+            
+            function showPrevImage() {
+                const galleryItems = document.querySelectorAll('.gallery-item img');
+                currentImageIndex = (currentImageIndex - 1 + galleryItems.length) % galleryItems.length;
+                openLightbox(currentImageIndex);
+            }
+            
+            // Gallery item'lara tıklama event'i ekle
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            galleryItems.forEach((item, index) => {
+                item.addEventListener('click', function() {
+                    openLightbox(index);
+                });
+            });
+            
+            // Lightbox kapatma events
+            const lightboxClose = document.getElementById('lightboxClose');
+            if (lightboxClose) {
+                lightboxClose.addEventListener('click', closeLightbox);
+            }
+            
+            // Navigasyon butonları
+            const lightboxNext = document.getElementById('lightboxNext');
+            const lightboxPrev = document.getElementById('lightboxPrev');
+            
+            if (lightboxNext) {
+                lightboxNext.addEventListener('click', showNextImage);
+            }
+            
+            if (lightboxPrev) {
+                lightboxPrev.addEventListener('click', showPrevImage);
+            }
+            
+            // Lightbox arka planına tıklayınca kapat
+            const lightbox = document.getElementById('lightbox');
+            if (lightbox) {
+                lightbox.addEventListener('click', function(e) {
+                    if (e.target === lightbox) {
+                        closeLightbox();
+                    }
+                });
+            }
+            
+            // ESC tuşu ile kapat, ok tuşları ile navigasyon
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    closeLightbox();
+                } else if (e.key === 'ArrowRight') {
+                    showNextImage();
+                } else if (e.key === 'ArrowLeft') {
+                    showPrevImage();
+                }
+            });
+        });
+    </script>
+    
+    <!-- Flatpickr JS -->
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <!-- Custom JS -->
+    <script src="js/translations.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
